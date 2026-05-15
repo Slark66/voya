@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voya — Curated Travel Experiences</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">VOYA</a>
+  <ul class="nav-links">
+    <li><a href="#destinations">Destinations</a></li>
+    <li><a href="#experiences">Experiences</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#booking" class="nav-cta">Book Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-tag">✦ Curated journeys since 2008</span>
+    <h1>Travel the world<br/><em>on your terms</em></h1>
+    <p>Handcrafted itineraries to the world's most extraordinary places. Every detail arranged, every moment yours.</p>
+    <div class="hero-btns">
+      <a href="#packages" class="btn-primary">Explore Packages</a>
+      <a href="#destinations" class="btn-outline">Our Destinations</a>
+    </div>
+  </div>
+</section>
+
+<!-- SEARCH -->
+<div class="search-bar-wrap">
+  <div class="search-bar">
+    <div class="search-field">
+      <label>Destination</label>
+      <select>
+        <option>Where do you want to go?</option>
+        <option>Maldives</option>
+        <option>Santorini, Greece</option>
+        <option>Kyoto, Japan</option>
+        <option>Patagonia, Chile</option>
+        <option>Morocco</option>
+        <option>Amalfi Coast, Italy</option>
+      </select>
+    </div>
+    <div class="search-field">
+      <label>Departure</label>
+      <input type="date" />
+    </div>
+    <div class="search-field">
+      <label>Return</label>
+      <input type="date" />
+    </div>
+    <div class="search-field" style="border-right:none">
+      <label>Travellers</label>
+      <select>
+        <option>2 Adults</option>
+        <option>1 Adult</option>
+        <option>2 Adults, 1 Child</option>
+        <option>2 Adults, 2 Children</option>
+        <option>Group (6+)</option>
+      </select>
+    </div>
+    <button class="search-submit">
+      <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      Search
+    </button>
+  </div>
+</div>
+
+<!-- DESTINATIONS -->
+<section class="destinations reveal" id="destinations">
+  <span class="section-tag">✦ Explore the globe</span>
+  <h2 class="section-title">Favourite <em>destinations</em></h2>
+  <p class="section-sub">From turquoise lagoons to ancient mountain passes — our curators have explored every corner so you never have to guess.</p>
+  <div class="dest-grid">
+    <div class="dest-card">
+      <img src="images/dest-maldives.jpg" alt="Maldives" loading="lazy" />
+      <div class="dest-card-overlay">
+        <span class="dest-region">Indian Ocean</span>
+        <div class="dest-name">Maldives</div>
+        <div class="dest-trips">14 curated trips</div>
+      </div>
+      <div class="dest-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+    </div>
+    <div class="dest-card">
+      <img src="images/dest-santorini.jpg" alt="Santorini" loading="lazy" />
+      <div class="dest-card-overlay">
+        <span class="dest-region">Mediterranean</span>
+        <div class="dest-name">Santorini</div>
+        <div class="dest-trips">9 curated trips</div>
+      </div>
+      <div class="dest-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+    </div>
+    <div class="dest-card">
+      <img src="images/dest-kyoto.jpg" alt="Kyoto" loading="lazy" />
+      <div class="dest-card-overlay">
+        <span class="dest-region">East Asia</span>
+        <div class="dest-name">Kyoto</div>
+        <div class="dest-trips">11 curated trips</div>
+      </div>
+      <div class="dest-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+    </div>
+    <div class="dest-card">
+      <img src="images/dest-patagonia.jpg" alt="Patagonia" loading="lazy" />
+      <div class="dest-card-overlay">
+        <span class="dest-region">South America</span>
+        <div class="dest-name">Patagonia</div>
+        <div class="dest-trips">7 curated trips</div>
+      </div>
+      <div class="dest-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+    </div>
+    <div class="dest-card">
+      <img src="images/dest-morocco.jpg" alt="Morocco" loading="lazy" />
+      <div class="dest-card-overlay">
+        <span class="dest-region">North Africa</span>
+        <div class="dest-name">Morocco</div>
+        <div class="dest-trips">8 curated trips</div>
+      </div>
+      <div class="dest-arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stats-grid reveal">
+    <div class="stat-item"><div class="stat-num">12K+</div><div class="stat-label">Happy Travellers</div></div>
+    <div class="stat-item"><div class="stat-num">86</div><div class="stat-label">Countries Covered</div></div>
+    <div class="stat-item"><div class="stat-num">340+</div><div class="stat-label">Curated Itineraries</div></div>
+    <div class="stat-item"><div class="stat-num">16</div><div class="stat-label">Years of Excellence</div></div>
+  </div>
+</div>
+
+<!-- EXPERIENCES -->
+<section class="experience reveal" id="experiences">
+  <span class="section-tag">✦ How we travel</span>
+  <h2 class="section-title">Crafted <em>experiences</em></h2>
+  <p class="section-sub">Every journey is as unique as you are. Choose the flavour that calls to you.</p>
+  <div class="exp-grid">
+    <div class="exp-card">
+      <div class="exp-icon">
+        <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <h3>Luxury Retreats</h3>
+      <p>Secluded overwater villas, private island resorts, and five-star hideaways that redefine indulgence.</p>
+      <a href="#packages" class="exp-link">Browse retreats <span>→</span></a>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon">
+        <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </div>
+      <h3>Honeymoon Journeys</h3>
+      <p>Begin your forever with a perfectly planned romantic escape — sunset dinners, candlelit beaches, and private moments.</p>
+      <a href="#packages" class="exp-link">Plan yours <span>→</span></a>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      </div>
+      <h3>Cultural Immersion</h3>
+      <p>Go beyond tourist trails. Live with locals, join festivals, and understand the soul of every destination.</p>
+      <a href="#packages" class="exp-link">Discover cultures <span>→</span></a>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon">
+        <svg viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+      </div>
+      <h3>Adventure Expeditions</h3>
+      <p>Trek remote glaciers, dive pristine reefs, or summit iconic peaks with our expert expedition leaders.</p>
+      <a href="#packages" class="exp-link">Go adventuring <span>→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="packages reveal" id="packages">
+  <span class="section-tag">✦ Top picks for 2026</span>
+  <h2 class="section-title">Featured <em>itineraries</em></h2>
+  <p class="section-sub">Hand-selected by our travel specialists — each package is designed to give you the very best of every destination.</p>
+  <div class="pkg-grid">
+
+    <div class="pkg-card">
+      <div class="pkg-img">
+        <img src="images/pkg-maldives.jpg" alt="Maldives package" loading="lazy" />
+        <span class="pkg-badge popular">Most Popular</span>
+      </div>
+      <div class="pkg-body">
+        <div class="pkg-meta">
+          <span><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Maldives</span>
+          <span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>7 Nights</span>
+        </div>
+        <div class="pkg-title">Overwater Serenity Escape</div>
+        <p class="pkg-desc">Private overwater bungalow, sunset cruises, snorkelling the house reef, and candlelit beach dining.</p>
+        <div class="pkg-footer">
+          <div class="pkg-price">
+            <span class="from">From</span>
+            <span class="amount">₹1,85,000</span>
+            <span class="per">/ person</span>
+          </div>
+          <a href="#contact" class="pkg-book">Book Now</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pkg-card">
+      <div class="pkg-img">
+        <img src="images/dest-kyoto.jpg" alt="Japan package" loading="lazy" />
+        <span class="pkg-badge">New</span>
+      </div>
+      <div class="pkg-body">
+        <div class="pkg-meta">
+          <span><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Japan</span>
+          <span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>10 Nights</span>
+        </div>
+        <div class="pkg-title">Cherry Blossom & Temples</div>
+        <p class="pkg-desc">Tokyo to Kyoto by bullet train, tea ceremonies, traditional ryokan stays, and sakura season walks.</p>
+        <div class="pkg-footer">
+          <div class="pkg-price">
+            <span class="from">From</span>
+            <span class="amount">₹2,10,000</span>
+            <span class="per">/ person</span>
+          </div>
+          <a href="#contact" class="pkg-book">Book Now</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pkg-card">
+      <div class="pkg-img">
+        <img src="images/pkg-europe.jpg" alt="Europe package" loading="lazy" />
+        <span class="pkg-badge">Bestseller</span>
+      </div>
+      <div class="pkg-body">
+        <div class="pkg-meta">
+          <span><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Europe</span>
+          <span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>14 Nights</span>
+        </div>
+        <div class="pkg-title">Grand European Odyssey</div>
+        <p class="pkg-desc">Paris, Swiss Alps, Venice, and Santorini — a grand tour covering the best of the continent by rail and ferry.</p>
+        <div class="pkg-footer">
+          <div class="pkg-price">
+            <span class="from">From</span>
+            <span class="amount">₹3,20,000</span>
+            <span class="per">/ person</span>
+          </div>
+          <a href="#contact" class="pkg-book">Book Now</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials reveal">
+  <span class="section-tag">✦ Traveller stories</span>
+  <h2 class="section-title">What our guests <em>say</em></h2>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">"Every detail was perfect. The hotel upgrades, private guides, sunrise hike — Voya turned our anniversary into something we'll talk about forever."</p>
+      <div class="testi-author">
+        <img class="testi-avatar" src="images/testi-priya.jpg" alt="Priya S." />
+        <div>
+          <div class="testi-name">Priya Sharma</div>
+          <div class="testi-trip">Maldives, 2025</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">"Having a dedicated consultant who actually knows the destination makes all the difference. Nothing compares to this level of service."</p>
+      <div class="testi-author">
+        <img class="testi-avatar" src="images/testi-rohan.jpg" alt="Rohan M." />
+        <div>
+          <div class="testi-name">Rohan Mehta</div>
+          <div class="testi-trip">Japan, 2025</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">"The Morocco itinerary was beyond anything I imagined. Street food tours, a night in the Sahara — genuinely life-changing."</p>
+      <div class="testi-author">
+        <img class="testi-avatar" src="images/testi-aisha.jpg" alt="Aisha K." />
+        <div>
+          <div class="testi-name">Aisha Khan</div>
+          <div class="testi-trip">Morocco, 2024</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter reveal" id="about">
+  <span class="section-tag">✦ Stay inspired</span>
+  <h2 class="section-title">Get exclusive <em>travel inspiration</em></h2>
+  <p class="section-sub">Hidden gems, early-access deals, and curated guides — delivered to your inbox every fortnight.</p>
+  <div class="nl-form">
+    <input type="email" placeholder="your@email.com" />
+    <button type="button" id="nl-btn">Subscribe</button>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery reveal" id="gallery">
+  <span class="section-tag">✦ Visual journey</span>
+  <h2 class="section-title">Glimpses from the <em>road</em></h2>
+  <p class="section-sub">A curated collection from travellers just like you — moments that made them fall in love with the world.</p>
+
+  <div class="gallery-filter">
+    <button class="active" data-filter="all">All</button>
+    <button data-filter="beach">Beach</button>
+    <button data-filter="mountain">Mountain</button>
+    <button data-filter="city">City</button>
+    <button data-filter="culture">Culture</button>
+  </div>
+
+  <div class="gallery-grid" id="galleryGrid">
+    <div class="gallery-item wide tall" data-cat="beach" data-src="images/dest-maldives.jpg">
+      <img src="images/gallery-maldives.jpg" alt="Maldives beach" loading="lazy" />
+      <div class="gallery-item-overlay"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+    </div>
+    <div class="gallery-item" data-cat="mountain" data-src="images/gallery-mountain.jpg">
+      <img src="images/gallery-mountain.jpg" alt="Mountain" loading="lazy" />
+      <div class="gallery-item-overlay"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+    </div>
+    <div class="gallery-item" data-cat="city" data-src="images/dest-santorini.jpg">
+      <img src="images/gallery-santorini.jpg" alt="Santorini" loading="lazy" />
+      <div class="gallery-item-overlay"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+    </div>
+    <div class="gallery-item tall" data-cat="culture" data-src="images/dest-kyoto.jpg">
+      <img src="images/gallery-kyoto.jpg" alt="Kyoto temple" loading="lazy" />
+      <div class="gallery-item-overlay"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+    </div>
+    <div class="gallery-item" data-cat="beach" data-src="images/pkg-maldives.jpg">
+      <img src="images/gallery-resort.jpg" alt="Resort" loading="lazy" />
+      <div class="gallery-item-overlay"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+    </div>
+    <div class="gallery-item" data-cat="culture" data-src="images/dest-morocco.jpg">
+      <img src="images/gallery-morocco.jpg" alt="Morocco" loading="lazy" />
+      <div class="gallery-item-overlay"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+    </div>
+    <div class="gallery-item wide" data-cat="mountain" data-src="images/dest-patagonia.jpg">
+      <img src="images/gallery-patagonia.jpg" alt="Patagonia" loading="lazy" />
+      <div class="gallery-item-overlay"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+    </div>
+    <div class="gallery-item" data-cat="city" data-src="images/pkg-europe.jpg">
+      <img src="images/gallery-europe.jpg" alt="Europe travel" loading="lazy" />
+      <div class="gallery-item-overlay"><svg viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lbClose">×</button>
+  <button class="lightbox-prev" id="lbPrev">‹</button>
+  <img src="" alt="Gallery image" id="lbImg" />
+  <button class="lightbox-next" id="lbNext">›</button>
+</div>
+
+<!-- BLOG -->
+<section class="blog reveal" id="blog">
+  <span class="section-tag">✦ Travel journal</span>
+  <h2 class="section-title">Stories from <em>the field</em></h2>
+  <p class="section-sub">Our writers and travellers share the moments, tips, and hidden gems that make every journey unforgettable.</p>
+
+  <div class="blog-grid">
+    <div class="blog-card">
+      <div class="blog-img">
+        <img src="images/blog-kyoto.jpg" alt="Japan blog" loading="lazy" />
+      </div>
+      <div class="blog-body">
+        <span class="blog-cat">Culture & History</span>
+        <h3 class="blog-title">Why Kyoto in Spring is Still the Most Magical Place on Earth</h3>
+        <p class="blog-excerpt">The crowds have returned, yes — but so has the sakura. We spent two weeks navigating Kyoto's ancient lanes to find the quiet gardens and tea houses the influencers haven't found yet.</p>
+        <div class="blog-meta">
+          <img class="blog-author-img" src="images/testi-priya.jpg" alt="Priya" />
+          <span class="blog-author-name">Priya Sharma</span>
+          <span class="blog-divider"></span>
+          <span class="blog-date">April 12, 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <div class="blog-img">
+        <img src="images/gallery-morocco.jpg" alt="Morocco blog" loading="lazy" />
+      </div>
+      <div class="blog-body">
+        <span class="blog-cat">Adventure</span>
+        <h3 class="blog-title">48 Hours in the Sahara: A Desert Night You Won't Forget</h3>
+        <p class="blog-excerpt">From Marrakech to Merzouga — we guide you through the best way to experience a night under Morocco's extraordinary stars.</p>
+        <div class="blog-meta">
+          <img class="blog-author-img" src="images/testi-rohan.jpg" alt="Rohan" />
+          <span class="blog-author-name">Rohan Mehta</span>
+          <span class="blog-divider"></span>
+          <span class="blog-date">Mar 28, 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <div class="blog-img">
+        <img src="images/gallery-resort.jpg" alt="Maldives blog" loading="lazy" />
+      </div>
+      <div class="blog-body">
+        <span class="blog-cat">Luxury Travel</span>
+        <h3 class="blog-title">The Maldives on a Budget: Yes, It's Actually Possible</h3>
+        <p class="blog-excerpt">Overwater bungalows don't have to cost a fortune. Here are the strategies our consultants use to get clients into paradise for less.</p>
+        <div class="blog-meta">
+          <img class="blog-author-img" src="images/testi-aisha.jpg" alt="Aisha" />
+          <span class="blog-author-name">Aisha Khan</span>
+          <span class="blog-divider"></span>
+          <span class="blog-date">Feb 15, 2026</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="blog-more">
+    <a href="#" class="btn-outline-ink">Read More Articles</a>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team reveal" id="team">
+  <span class="section-tag">✦ The people behind your journey</span>
+  <h2 class="section-title">Meet the <em>team</em></h2>
+  <p class="section-sub">Passionate travellers themselves — our consultants have collectively visited over 120 countries and lived in six.</p>
+
+  <div class="team-grid">
+    <div class="team-card">
+      <div class="team-photo-wrap">
+        <img src="images/team-priya.jpg" alt="Priya Sharma" loading="lazy" />
+      </div>
+      <div class="team-name">Priya Sharma</div>
+      <div class="team-role">Founder & Lead Curator</div>
+      <p class="team-bio">Priya has visited 78 countries and founded Voya after a life-changing solo trip through Southeast Asia in 2007.</p>
+      <div class="team-socials">
+        <a href="#">in</a><a href="#">IG</a>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <div class="team-photo-wrap">
+        <img src="images/team-rohan.jpg" alt="Rohan Mehta" loading="lazy" />
+      </div>
+      <div class="team-name">Rohan Mehta</div>
+      <div class="team-role">Head of Expeditions</div>
+      <p class="team-bio">A seasoned trekker and scuba instructor, Rohan designs all of Voya's adventure itineraries across 6 continents.</p>
+      <div class="team-socials">
+        <a href="#">in</a><a href="#">IG</a>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <div class="team-photo-wrap">
+        <img src="images/team-aisha.jpg" alt="Aisha Khan" loading="lazy" />
+      </div>
+      <div class="team-name">Aisha Khan</div>
+      <div class="team-role">Luxury Travel Specialist</div>
+      <p class="team-bio">From Bora Bora to the Amalfi Coast, Aisha has an unrivalled network of luxury hoteliers and private villa owners.</p>
+      <div class="team-socials">
+        <a href="#">in</a><a href="#">IG</a>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <div class="team-photo-wrap">
+        <img src="images/team-arjun.jpg" alt="Arjun Das" loading="lazy" />
+      </div>
+      <div class="team-name">Arjun Das</div>
+      <div class="team-role">Cultural Experiences Lead</div>
+      <p class="team-bio">Fluent in five languages, Arjun builds immersive cultural programmes that go far beyond the typical tourist trail.</p>
+      <div class="team-socials">
+        <a href="#">in</a><a href="#">IG</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq reveal" id="faq">
+  <div class="faq-layout">
+    <div class="faq-sidebar">
+      <span class="section-tag">✦ Questions & answers</span>
+      <h2 class="section-title">Got a <em>question?</em></h2>
+      <p>We know travel planning can feel overwhelming. Here are the questions our clients ask most often — and the honest answers.</p>
+      <a href="#booking" class="faq-contact-btn">Ask Us Directly</a>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-question">
+          How far in advance should I book?
+          <span class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="faq-answer">We recommend booking at least 3–6 months in advance, especially for peak seasons (December–January and April–June). Popular destinations like the Maldives and Santorini can get booked out 9–12 months ahead for premium properties.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Are your packages fully customisable?
+          <span class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="faq-answer">Absolutely. Our listed packages are starting points — every single element can be changed. Flight class, hotel category, activities, duration, and even combining two destinations into one trip. Your consultant will work with you until it feels exactly right.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do you assist with visas?
+          <span class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="faq-answer">Yes. Our visa team assists with documentation, forms, and appointments for Indian passport holders travelling to all major destinations. We also have partnerships with visa facilitation services for faster processing where available.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Is travel insurance included?
+          <span class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="faq-answer">Travel insurance is strongly recommended and can be added to any package. We partner with leading insurers to offer comprehensive cover including medical emergencies, trip cancellation, and baggage loss. We'll help you choose the right plan for your trip.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What's your cancellation policy?
+          <span class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="faq-answer">Our standard policy allows full refunds up to 60 days before departure, a 50% refund between 30–60 days, and credits (valid 18 months) within 30 days. Many of our hotel and flight partners offer flexible rates — your consultant will flag these options at booking.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do you arrange group or corporate travel?
+          <span class="faq-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="faq-answer">We love group travel! We specialise in groups of 6 to 100+ — family reunions, wedding groups, corporate retreats, and incentive travel. Dedicated group coordinators, negotiated rates, and group-friendly itineraries are all part of the package.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking reveal" id="booking">
+  <span class="section-tag">✦ Ready to explore?</span>
+  <h2 class="section-title">Book your <em>journey</em></h2>
+  <p class="section-sub">Fill in the form and a dedicated travel consultant will get back to you within 24 hours with a personalised itinerary.</p>
+
+  <div class="booking-layout">
+    <div class="booking-info">
+      <div class="booking-info-item">
+        <div class="booking-info-icon">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 3.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div class="booking-info-text">
+          <h4>24-hour response</h4>
+          <p>A real consultant will review your request and respond with a custom proposal within one business day.</p>
+        </div>
+      </div>
+      <div class="booking-info-item">
+        <div class="booking-info-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="booking-info-text">
+          <h4>Secure & confidential</h4>
+          <p>Your personal information is encrypted and never shared with third parties. We take privacy seriously.</p>
+        </div>
+      </div>
+      <div class="booking-info-item">
+        <div class="booking-info-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div class="booking-info-text">
+          <h4>No obligation quote</h4>
+          <p>Your initial consultation is completely free. We build your itinerary first — you decide if you love it.</p>
+        </div>
+      </div>
+      <div class="booking-info-item">
+        <div class="booking-info-icon">
+          <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <div class="booking-info-text">
+          <h4>Dedicated support</h4>
+          <p>One consultant, start to finish. No hand-offs, no call centres — just someone who knows your trip inside-out.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="booking-form">
+      <div id="bookingFormWrap">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Aarav" />
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Singh" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="hello@example.com" />
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+91 98765 43210" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Destination</label>
+            <select>
+              <option value="">Select a destination</option>
+              <option>Maldives</option>
+              <option>Japan</option>
+              <option>Europe</option>
+              <option>Morocco</option>
+              <option>Patagonia</option>
+              <option>Bali, Indonesia</option>
+              <option>Other / Not sure yet</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Trip Type</label>
+            <select>
+              <option value="">Select type</option>
+              <option>Honeymoon</option>
+              <option>Family Holiday</option>
+              <option>Adventure Trip</option>
+              <option>Luxury Retreat</option>
+              <option>Cultural Immersion</option>
+              <option>Group / Corporate</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Approximate Departure</label>
+            <input type="month" />
+          </div>
+          <div class="form-group">
+            <label>Number of Travellers</label>
+            <select>
+              <option>1 Adult</option>
+              <option>2 Adults</option>
+              <option>2 Adults + 1 Child</option>
+              <option>2 Adults + 2 Children</option>
+              <option>Group (6–15)</option>
+              <option>Large Group (15+)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Budget Range (per person, INR)</label>
+          <select>
+            <option>Up to ₹1,00,000</option>
+            <option>₹1,00,000 – ₹2,00,000</option>
+            <option>₹2,00,000 – ₹4,00,000</option>
+            <option>₹4,00,000 – ₹7,00,000</option>
+            <option>₹7,00,000+</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Tell us about your dream trip</label>
+          <textarea placeholder="What kind of experiences matter most to you? Any special occasions, dietary needs, accessibility requirements, or destinations you've always dreamed of?"></textarea>
+        </div>
+        <button class="form-submit" id="bookingSubmit">
+          <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          Send My Enquiry
+        </button>
+        <p class="form-note">By submitting, you agree to our Privacy Policy. We'll never share your data.</p>
+      </div>
+      <div class="form-success" id="formSuccess">
+        <div class="check-icon">✓</div>
+        <h3>Enquiry received!</h3>
+        <p>Thank you for reaching out. One of our travel consultants will review your request and be in touch within 24 hours with a personalised itinerary proposal.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="footer-top">
+    <div>
+      <a href="#" class="footer-logo">VOYA</a>
+      <p class="footer-desc">We believe travel changes you. Our mission is to make every journey extraordinary — from the first click to the final farewell.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Destinations</h4>
+      <ul>
+        <li><a href="#">Maldives</a></li>
+        <li><a href="#">Japan</a></li>
+        <li><a href="#">Europe</a></li>
+        <li><a href="#">Morocco</a></li>
+        <li><a href="#">Patagonia</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Flight Booking</a></li>
+        <li><a href="#">Hotel Reservations</a></li>
+        <li><a href="#">Visa Assistance</a></li>
+        <li><a href="#">Travel Insurance</a></li>
+        <li><a href="#">Private Tours</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <ul>
+        <li><a href="mailto:hello@voya.travel">hello@voya.travel</a></li>
+        <li><a href="tel:+911800123456">+91 1800 123 456</a></li>
+        <li><a href="#">Dispur, Assam, India</a></li>
+        <li><a href="#">Mon–Sat, 9am–7pm</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Voya Travel. All rights reserved.</span>
+    <div class="footer-social">
+      <a href="#" title="Instagram">IG</a>
+      <a href="#" title="Facebook">FB</a>
+      <a href="#" title="Twitter">𝕏</a>
+      <a href="#" title="YouTube">YT</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
